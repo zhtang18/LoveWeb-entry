@@ -1,2 +1,1 @@
-# LoveWeb-entry
-Public entrance only. No private application or database configuration.
+This repository contains only the public entrance. Private application code, environment files, passwords, personal records, and photos are not published here.
