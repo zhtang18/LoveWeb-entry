@@ -1,1 +1,1 @@
-This repository contains only the public entrance. Private application code, environment files, passwords, personal records, and photos are not published here.
+This repository contains the built frontend with GitHub OAuth sign-in. Environment files, administrative credentials, personal records, and private photos are not published here.
